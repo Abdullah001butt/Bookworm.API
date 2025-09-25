@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Bookworm.Common\Bookworm.Common.csproj" />
+    <ProjectReference Include="..\Bookworm.DTO\Bookworm.DTO.csproj" />
+    <ProjectReference Include="..\Bookworm.Repositories\Bookworm.Repositories.csproj" />
+  </ItemGroup>
+
+</Project>
